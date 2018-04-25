@@ -1,6 +1,6 @@
 ## LAB 2 DEEP LEARNING :
 
-**NAME : SINDHUJA THOUTULA **
+**NAME : SINDHUJA THOUTULA**
 
 **CLASS ID : "48"**
 
@@ -17,9 +17,13 @@ The primary motive of this assignment is to perform Text Classification by consi
 Categories considered for text classification are : 
 
 i)Technology
-ii)Movies 
+
+ii)Movies
+ 
 iii)Social Media
-iv)Politics 
+
+iv)Politics
+ 
 v)History 
 
 **III) APPROACH :**
